@@ -1,0 +1,31 @@
+
+.nav-cont {
+    background-color: #2c3e50;
+}
+
+.bg-hero {
+    background-color: #1ABC9C !important; 
+}
+
+.bg-hero {
+    min-height: 80vh;
+}
+
+.my-hr {
+    padding: 0.1rem;
+    width: 20% !important;
+}
+
+.about-me {
+    background-color: #1ABC9C !important; 
+    min-height: 45vh;
+}
+
+.footer {
+    background-color: #2C3E50;
+}
+
+.social-link:hover i {
+    background-color: white !important;
+    color: black !important;
+}
